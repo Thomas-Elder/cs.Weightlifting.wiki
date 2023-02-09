@@ -43,7 +43,9 @@ The Startup class needs to be told about the db, in the ConfigureServices functi
 
 `services.AddDbContext<LiftContext>(options =>`
                     `options.UseSqlServer(Configuration.GetConnectionString("liftContext")));`
-`Where liftContext is specified in appsettings.json:`
+
+Where liftContext is specified in appsettings.json:
+
 `"AllowedHosts": "*",`
   `"ConnectionStrings": {`
     `"liftContext": "Server=(localdb)\\MSSQLLocalDB;Initial Catalog=liftContext;Integrated Security=True;Connect Timeout=30;Encrypt=False;TrustServerCertificate=False;ApplicationIntent=ReadWrite;MultiSubnetFailover=False"`
