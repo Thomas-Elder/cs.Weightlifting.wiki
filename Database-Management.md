@@ -57,9 +57,11 @@ Once this is setup, we can create a migration.
 A new migration is created any time we want to make a change to the database, including initially creating tables based on the models we've created.
 
 In the Package Manager Console: 
+
 `dotnet ef migrations add InitialCreate`
 
 Then to update the database with this migration:
+
 `dotnet ef database update`
 
 This should create all the tables for the Models we specified in the Context.
