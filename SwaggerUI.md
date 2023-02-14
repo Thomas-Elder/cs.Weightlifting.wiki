@@ -2,37 +2,8 @@ Swagger is a suite of tools that makes it easy to describe an API. It automatica
 
 It can be used by adding it to the app in Program.cs:
 
-`if (app.Environment.IsDevelopment())`
-`{`
-    `app.UseSwagger();`
-    `app.UseSwaggerUI();`
-`}`
+![image](https://user-images.githubusercontent.com/1981302/218624737-d8d115f9-099b-4119-8534-c60393ae6e63.png)
 
 In this project as there is authorization involved for some endpoints, we also need to specify how that's going to work also in Program.cs:
 
-`builder.Services.AddSwaggerGen(c =>`
-`{`
-    `c.AddSecurityDefinition("Bearer", new OpenApiSecurityScheme`
-    `{`
-        `Description = "Token only",`
-        `Type = SecuritySchemeType.Http,`
-        `BearerFormat = "JWT",`
-        `In = ParameterLocation.Header,`
-        `Scheme = "Bearer"`
-    `});`
-
-    `c.AddSecurityRequirement(new OpenApiSecurityRequirement`
-    `{`
-        `{`
-            `new OpenApiSecurityScheme`
-            `{`
-                `Reference = new OpenApiReference`
-                `{`
-                    `Type = ReferenceType.SecurityScheme,`
-                    `Id = "Bearer"`
-                `}`
-            `},`
-            `new string[] { }`
-        `}`
-    `});`
-`});`
+![image](https://user-images.githubusercontent.com/1981302/218624705-04b2e0fd-76d4-4326-9958-93f8637bdbc0.png)
