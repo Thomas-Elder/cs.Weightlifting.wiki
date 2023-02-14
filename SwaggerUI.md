@@ -12,7 +12,6 @@ In this project as there is authorization involved for some endpoints, we also n
 
 `builder.Services.AddSwaggerGen(c =>`
 `{`
-
     `c.AddSecurityDefinition("Bearer", new OpenApiSecurityScheme`
     `{`
         `Description = "Token only",`
