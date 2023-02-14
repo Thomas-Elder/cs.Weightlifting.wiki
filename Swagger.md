@@ -1,1 +1,0 @@
-A page for explaining how Swagger works with this project.
