@@ -4,10 +4,13 @@ A page for documenting how to manage the database, things like initialisation, n
 Once the repo has been cloned you need to set up the database. 
 
 First install the dotnet-ef cli tool:
+
 `dotnet tool install --global dotnet-ef`
 
 Then, ensuring you're in the API project directory, update the database with each context's migrations:
+
 `dotnet-ef database update --context WeightliftingContext`
+
 `dotnet-ef database update --context UserContext`
 
 ## Requirements
