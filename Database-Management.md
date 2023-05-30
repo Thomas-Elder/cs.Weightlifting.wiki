@@ -7,8 +7,8 @@ First install the dotnet-ef cli tool:
 `dotnet tool install --global dotnet-ef`
 
 Then, ensuring you're in the API project directory, update the database with each context's migrations:
-dotnet-ef database update --context WeightliftingContext
-dotnet-ef database update --context UserContext
+`dotnet-ef database update --context WeightliftingContext`
+`dotnet-ef database update --context UserContext`
 
 ## Requirements
 ### Tools
