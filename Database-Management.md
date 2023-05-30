@@ -1,8 +1,19 @@
 A page for documenting how to manage the database, things like initialisation, new migrations, deploying to Azure.
 
+## Quick Start
+Once the repo has been cloned you need to set up the database. 
+
+First install the dotnet-ef cli tool:
+`dotnet tool install --global dotnet-ef`
+
+Then, ensuring you're in the API project directory, update the database with each context's migrations:
+dotnet-ef database update --context WeightliftingContext
+dotnet-ef database update --context UserContext
+
 ## Requirements
 ### Tools
 The Package Manager Console is used to create migrations and update the database. 
+Also the dotnet ef tool is no longer part of the .NET Core SDK, so this needs to be installed separately via the pmc:
 
 ### Libraries
 The following libraries are required:
@@ -58,7 +69,7 @@ A new migration is created any time we want to make a change to the database, in
 
 In the Package Manager Console: 
 
-`dotnet ef migrations add InitialCreate`
+`dotnet ef migrations add <MigrationName>`
 
 Then to update the database with this migration:
 
@@ -73,4 +84,3 @@ In this application we have two Contexts, so we need to specify which Context we
 Then we need to specify which Context we're updating the db after creating the migration:
 
 `dotnet ef database update --context WeightliftingContext`
-
